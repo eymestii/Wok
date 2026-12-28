@@ -1,0 +1,19 @@
+# Compilados y salidas de build
+build/
+wok
+prueba_*
+*.o
+*.d
+*.a
+*.so
+
+# Pruebas
+pruebas/
+
+# Temporales y editores
+*~
+*.swp
+*.swo
+*.tmp
+*.log
+.DS_Store
